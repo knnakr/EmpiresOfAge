@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89840aabe8ddaad459cabf94d77d2310, type: 3}
+  m_Name: BuildMarket
+  m_EditorClassIdentifier: 
+  actionName: BuildMarket
+  icon: {fileID: 1686075057, guid: 51b3872faa589de4bb936aa18ddc5ac0, type: 3}
+  description: 
+  hotKey: 0
+  cost:
+    wood: 100
+    food: 0
+    gold: 50
+  requiredBuilding: 
+  requiredTechnology: 
+  buildingPrefab: {fileID: 3102235111441439032, guid: c3f576fec9299524b91ef6107359f09e, type: 3}

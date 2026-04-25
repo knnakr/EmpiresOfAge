@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faad1e5b9a65ab44db6cb1b6ba515a5f, type: 3}
+  m_Name: Train Villager
+  m_EditorClassIdentifier: 
+  actionName: Train Villager
+  icon: {fileID: 1491450606, guid: a51333064b1d3cd4c98674cf8bfd55a3, type: 3}
+  description: 
+  hotKey: 0
+  cost:
+    wood: 0
+    food: 50
+    gold: 0
+  requiredBuilding: 
+  requiredTechnology: 
+  unitPrefab: {fileID: 4237353138257270771, guid: 7ea6003b6fb2e974fadd2b5e3158d3ee, type: 3}
+  productionTime: 10
+  populationCost: 1

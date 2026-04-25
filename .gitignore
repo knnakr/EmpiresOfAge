@@ -1,0 +1,62 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# Unity/Plastic SCM metadata
+.plastic/
+hidden_changes.conf
+ignore.conf
+*.meta.private.*
+*.asset.private.*
+
+# Auto-generated Visual Studio / Rider files
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Unity generated metadata for VS projects
+*.csproj.meta
+*.sln.meta
+*.slnx.meta
+
+# Builds and packaged artifacts
+*.apk
+*.aab
+*.unitypackage
+
+# Addressables / build cache
+[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+# IDE folders
+.vs/
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep these in git:
+# - Assets/
+# - Packages/manifest.json
+# - Packages/packages-lock.json
+# - ProjectSettings/

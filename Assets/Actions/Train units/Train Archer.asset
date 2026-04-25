@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faad1e5b9a65ab44db6cb1b6ba515a5f, type: 3}
+  m_Name: Train Archer
+  m_EditorClassIdentifier: 
+  actionName: TrainArcher
+  icon: {fileID: -823513788, guid: 02e5d6575cd0a694cbdc66a7a589e5d9, type: 3}
+  description: 
+  hotKey: 0
+  cost:
+    wood: 20
+    food: 50
+    gold: 0
+  requiredBuilding: 
+  requiredTechnology: 
+  unitPrefab: {fileID: 5699029523090622152, guid: 4a438900b96b89541baac0e48fdafd47, type: 3}
+  productionTime: 10
+  populationCost: 1
