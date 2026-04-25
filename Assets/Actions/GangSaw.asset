@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46b9c3f4e404a9c43b079766c222e985, type: 3}
+  m_Name: GangSaw
+  m_EditorClassIdentifier: 
+  actionName: Action
+  icon: {fileID: 1125712298, guid: b2e5df985d542964baea364c2c80b991, type: 3}
+  description: 
+  hotKey: 0
+  cost:
+    wood: 0
+    food: 0
+    gold: 0
+  requiredBuilding: 
+  requiredTechnology: 
+  upgradeName: GangSaw
+  targetResource: 0
+  bonusValue: 1
+  goldCost: 150

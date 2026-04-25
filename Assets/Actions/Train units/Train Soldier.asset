@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faad1e5b9a65ab44db6cb1b6ba515a5f, type: 3}
+  m_Name: Train Soldier
+  m_EditorClassIdentifier: 
+  actionName: TrainSoldier
+  icon: {fileID: 56898312, guid: 009dda02198b5fd47922e1c33799f8d9, type: 3}
+  description: 
+  hotKey: 0
+  cost:
+    wood: 0
+    food: 50
+    gold: 50
+  requiredBuilding: 
+  requiredTechnology: 
+  unitPrefab: {fileID: 1164138042932828133, guid: b057d9b97b396b24893562c8d0cc35d1, type: 3}
+  productionTime: 10
+  populationCost: 1

@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 19d6e273d0830704297b2ea5815741e5, type: 3}
+  m_Name: BuyFood
+  m_EditorClassIdentifier: 
+  actionName: Action
+  icon: {fileID: 1052576521, guid: 3d5dab289cd75484e84733a064f11127, type: 3}
+  description: 
+  hotKey: 0
+  cost:
+    wood: 0
+    food: 0
+    gold: 0
+  requiredBuilding: 
+  requiredTechnology: 
+  tradeType: 0
+  targetResource: 1

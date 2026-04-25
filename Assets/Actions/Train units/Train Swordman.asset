@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: faad1e5b9a65ab44db6cb1b6ba515a5f, type: 3}
+  m_Name: Train Swordman
+  m_EditorClassIdentifier: 
+  actionName: TrainSwordsman
+  icon: {fileID: -1728913609, guid: d5d8fce517f23044fbcd0596b40cfbb5, type: 3}
+  description: 
+  hotKey: 0
+  cost:
+    wood: 0
+    food: 100
+    gold: 50
+  requiredBuilding: 
+  requiredTechnology: 
+  unitPrefab: {fileID: 3189848047210731899, guid: 5b893e4af1238ea498b67257b5487e87, type: 3}
+  productionTime: 10
+  populationCost: 1

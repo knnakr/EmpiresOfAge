@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89840aabe8ddaad459cabf94d77d2310, type: 3}
+  m_Name: BuildBarracks
+  m_EditorClassIdentifier: 
+  actionName: Action
+  icon: {fileID: -363546294, guid: abec6f787daf19542806750c54d9863f, type: 3}
+  description: 
+  hotKey: 0
+  cost:
+    wood: 1
+    food: 0
+    gold: 0
+  requiredBuilding: 
+  requiredTechnology: 
+  buildingPrefab: {fileID: 424290889509355236, guid: 71a2faa7f997f894485cd2304e74f257, type: 3}
